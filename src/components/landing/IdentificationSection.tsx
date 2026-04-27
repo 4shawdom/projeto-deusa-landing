@@ -17,7 +17,7 @@ export function IdentificationSection() {
           </p>
           <p className="text-xl font-bold text-foreground">
             Isso não é falta de esforço. É efeito platô.
-            Seu metabolismo travou — e nenhuma dieta convencional resolve isso.
+            Seu metabolismo travou. E nenhuma dieta convencional resolve isso.
           </p>
         </motion.div>
       </div>
