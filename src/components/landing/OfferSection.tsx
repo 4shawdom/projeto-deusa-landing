@@ -49,9 +49,13 @@ export function OfferSection() {
         >
           <p className="text-sm uppercase tracking-widest text-primary font-bold mb-4">A oferta</p>
           <h2 className="font-display text-4xl sm:text-5xl font-bold tracking-tight leading-tight">
-            Tudo isso por{" "}
-            <span className="gradient-text italic">menos que um café</span>
+            Até 10kg a menos em 45 dias.
+            <br />
+            <span className="gradient-text italic">Por menos que um café.</span>
           </h2>
+          <p className="text-muted-foreground text-lg">
+            A calça fecha. O espelho muda. Os elogios chegam.
+          </p>
         </motion.div>
 
         <motion.div

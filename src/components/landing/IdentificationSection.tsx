@@ -2,20 +2,22 @@ import { motion } from "framer-motion";
 
 export function IdentificationSection() {
   return (
-    <section className="py-16 relative overflow-hidden bg-background">
-      <div className="relative z-10 max-w-2xl mx-auto px-4 text-center">
+    <section className="py-16 bg-background">
+      <div className="max-w-2xl mx-auto px-4 text-center">
         <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
-          className="space-y-4">
+          className="space-y-5">
           <p className="font-display text-3xl sm:text-4xl font-bold text-foreground leading-tight">
-            Você malha. Faz dieta. Passa fome.
+            Você já ficou parada na frente do espelho
+            <br />
+            <span className="gradient-text italic">e desviou o olhar.</span>
           </p>
-          <p className="font-display text-3xl sm:text-4xl font-bold text-foreground leading-tight">
-            E o peso{" "}
-            <span className="gradient-text italic">não sai.</span>
+          <p className="text-lg text-muted-foreground">
+            Já escolheu a roupa que esconde. Recusou foto. Evitou praia.
+            Fez dieta, malhou, se privou — e a balança quase não moveu.
           </p>
-          <p className="text-lg text-muted-foreground mt-6">
-            Isso não é falta de força de vontade.
-            É o seu corpo em modo de defesa — travado, sem queimar gordura.
+          <p className="text-xl font-bold text-foreground">
+            Isso não é falta de esforço. É efeito platô.
+            Seu metabolismo travou — e nenhuma dieta convencional resolve isso.
           </p>
         </motion.div>
       </div>
