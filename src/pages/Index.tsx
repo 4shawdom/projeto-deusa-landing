@@ -3,6 +3,7 @@ import { HeroSection } from "@/components/landing/HeroSection";
 import { IdentificationSection } from "@/components/landing/IdentificationSection";
 import { EnemySection } from "@/components/landing/EnemySection";
 import { BigIdeaSection } from "@/components/landing/BigIdeaSection";
+import { HowItWorksSection } from "@/components/landing/HowItWorksSection";
 import { FeaturesSection } from "@/components/landing/FeaturesSection";
 import { BeforeAfterSection } from "@/components/landing/BeforeAfterSection";
 import { TestimonialsSection } from "@/components/landing/TestimonialsSection";
@@ -17,6 +18,7 @@ const Index = () => (
     <IdentificationSection />
     <EnemySection />
     <BigIdeaSection />
+    <HowItWorksSection />
     <FeaturesSection />
     <BeforeAfterSection />
     <TestimonialsSection />
