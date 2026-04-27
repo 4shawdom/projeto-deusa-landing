@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+﻿import { motion } from "framer-motion";
 import { ArrowRight, ShieldCheck, Zap } from "lucide-react";
 
 const PAYMENT_LINK = "https://pay.cakto.com.br/nftmszh_823144";
@@ -18,21 +18,19 @@ export function HeroSection() {
 
         <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.1 }}
           className="font-display text-4xl sm:text-6xl lg:text-7xl font-bold leading-[1.06] mb-4 tracking-tight">
-          Perca até 10kg em 45 dias —
+          Perca até 10kg em 45 dias
           <br />
           <span className="gradient-text italic">mesmo que seu corpo pareça travado.</span>
         </motion.h1>
 
         <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.2 }}
           className="text-lg sm:text-xl text-muted-foreground mb-4 leading-relaxed">
-          Sem dieta restritiva. Sem academia. Sem sofrimento.
+          Nada de dieta maluca, academia ou sofrimento desnecessário.
         </motion.p>
 
         <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.25 }}
           className="text-base sm:text-lg text-foreground font-semibold mb-10">
-          Aquela calça volta a fechar.
-          O espelho vira seu aliado.
-          O corpo responde — de verdade.
+          Aquela calça volta a fechar, o espelho vira seu aliado e o corpo finalmente responde.
         </motion.p>
 
         <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.3 }}
@@ -45,7 +43,7 @@ export function HeroSection() {
           <div className="flex flex-wrap items-center justify-center gap-3 text-xs text-muted-foreground font-medium">
             <span className="flex items-center gap-1"><ShieldCheck className="w-3.5 h-3.5 text-primary" /> Garantia de 7 dias</span>
             <span>·</span>
-            <span>R$19,90 — pagamento único</span>
+            <span>R$19,90 pagamento único</span>
             <span>·</span>
             <span>Acesso imediato</span>
           </div>

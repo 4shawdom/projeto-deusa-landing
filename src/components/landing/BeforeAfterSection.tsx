@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+﻿import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import heroWoman from "@/assets/hero-woman.jpg";
 import mockup from "/mockup.png";
@@ -47,7 +47,7 @@ export function BeforeAfterSection() {
             transition={{ duration: 0.75 }}
             className="relative rounded-[3rem] overflow-hidden aspect-[4/5] shadow-2xl border-4 border-white group"
           >
-            {/* Photo — muted, darker tones */}
+            {/* Photo muted, darker tones */}
             <img
               src="/landing/antes.jpg"
               alt="Mulher antes da transformação"
@@ -84,7 +84,7 @@ export function BeforeAfterSection() {
                 "Faço tudo certo e não emagreço."
               </p>
               <p className="text-white/70 text-sm sm:text-base leading-relaxed">
-                Treino, dieta, esforço — e o corpo não responde. A culpa nunca foi sua.
+                Treino, dieta, esforço e o corpo não responde. A culpa nunca foi sua.
               </p>
             </div>
           </motion.div>
@@ -97,7 +97,7 @@ export function BeforeAfterSection() {
             transition={{ duration: 0.75, delay: 0.15 }}
             className="relative rounded-[3rem] overflow-hidden aspect-[4/5] shadow-2xl shadow-primary/20 border-4 border-white group"
           >
-            {/* Photo — warm, vibrant */}
+            {/* Photo warm, vibrant */}
             <img
               src="/landing/depois.jpg"
               alt="Mulher após a transformação"
@@ -135,7 +135,7 @@ export function BeforeAfterSection() {
                 "Finalmente entendi o meu corpo."
               </p>
               <p className="text-white/90 text-sm sm:text-base leading-relaxed">
-                Em 45 dias, resultado real — sem academia, sem dieta extrema.
+                Em 45 dias, resultado real sem academia, sem dieta extrema.
               </p>
             </div>
           </motion.div>

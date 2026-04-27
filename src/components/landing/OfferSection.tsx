@@ -1,11 +1,11 @@
-import { motion } from "framer-motion";
+﻿import { motion } from "framer-motion";
 import { Check, Shield, Infinity, ArrowRight, Zap } from "lucide-react";
 
 const PAYMENT_LINK = "https://pay.cakto.com.br/nftmszh_823144";
 
 const includes = [
   "Protocolo Reset Metabólico 45D completo",
-  "Treinos de 12 min em casa — sem equipamento",
+  "Treinos de 12 min em casa sem equipamento",
   "Guia de nutrição anti-inflamatória feminina",
   "Protocolo gordura abdominal e pós-parto",
   "Sistema de hábitos diários com checklists",
@@ -15,20 +15,20 @@ const includes = [
 const bonuses = [
   {
     emoji: "🚨",
-    title: "BÔNUS 1: Protocolo de Emergência — Primeiros 7 Dias",
+    title: "BÔNUS 1: Protocolo de Emergência Primeiros 7 Dias",
     desc: "Desinche e perca os primeiros quilos rápido. Resultado visível na primeira semana para te motivar a continuar.",
     value: "R$47",
   },
   {
     emoji: "😴",
-    title: "BÔNUS 2: Guia Anti-Cortisol — Sono e Estresse",
+    title: "BÔNUS 2: Guia Anti-Cortisol Sono e Estresse",
     desc: "Cortisol alto é o maior inimigo da perda de peso feminina. Este guia elimina esse bloqueio em 7 dias.",
     value: "R$37",
   },
   {
     emoji: "🛒",
     title: "BÔNUS 3: Lista de Compras Aceleradora",
-    desc: "O que comprar no mercado hoje para acelerar o metabolismo — sem gastar mais do que você já gasta.",
+    desc: "O que comprar no mercado hoje para acelerar o metabolismo sem gastar mais do que você já gasta.",
     value: "R$27",
   },
 ];
@@ -110,7 +110,7 @@ export function OfferSection() {
 
             {/* Bonuses */}
             <div>
-              <p className="text-xs uppercase tracking-widest text-muted-foreground font-bold mb-4">Bônus exclusivos — grátis hoje</p>
+              <p className="text-xs uppercase tracking-widest text-muted-foreground font-bold mb-4">Bônus exclusivos grátis hoje</p>
               <div className="space-y-4">
                 {bonuses.map((b, i) => (
                   <motion.div
@@ -139,7 +139,7 @@ export function OfferSection() {
               <Shield className="w-10 h-10 text-green-500 mx-auto mb-3" />
               <p className="font-bold text-foreground text-lg mb-2">Garantia Incondicional de 7 Dias</p>
               <p className="text-sm text-muted-foreground font-body">
-                Entrou, testou, não gostou por qualquer motivo — devolvemos 100% do seu dinheiro.
+                Entrou, testou, não gostou por qualquer motivo devolvemos 100% do seu dinheiro.
                 Sem pergunta. Sem burocracia. O risco é todo nosso.
               </p>
             </div>

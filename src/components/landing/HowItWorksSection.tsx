@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+﻿import { motion } from "framer-motion";
 
 const steps = [
   {
@@ -9,7 +9,7 @@ const steps = [
   },
   {
     number: "02",
-    title: "12 minutos por dia — em casa",
+    title: "12 minutos por dia em casa",
     desc: "Treinos curtos, específicos para o metabolismo feminino. Sem academia, sem equipamento, sem hora marcada. Cabe em qualquer rotina.",
     detail: "Dias 1 a 45",
   },
@@ -22,7 +22,7 @@ const steps = [
   {
     number: "04",
     title: "Transformação visível em 45 dias",
-    desc: "Até 10kg a menos. Medidas reduzidas. Você no espelho — e pela primeira vez em muito tempo, você vai querer olhar.",
+    desc: "Até 10kg a menos. Medidas reduzidas. Você no espelho e pela primeira vez em muito tempo, você vai querer olhar.",
     detail: "Dia 45",
   },
 ];
@@ -37,7 +37,7 @@ export function HowItWorksSection() {
           className="text-center mb-10">
           <p className="text-sm uppercase tracking-widest text-primary font-bold mb-3">Como funciona</p>
           <h2 className="font-display text-3xl sm:text-4xl font-bold leading-tight">
-            Do dia 1 ao dia 45 —
+            Do dia 1 ao dia 45
             <br />
             <span className="gradient-text italic">o que acontece com o seu corpo</span>
           </h2>

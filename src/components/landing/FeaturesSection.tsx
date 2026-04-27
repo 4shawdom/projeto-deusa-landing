@@ -1,11 +1,11 @@
-import { motion } from "framer-motion";
+﻿import { motion } from "framer-motion";
 import { Check } from "lucide-react";
 
 const benefits = [
-  { text: "A calça que você guardou volta a fechar — em até 2 semanas", tag: "resultado visível" },
+  { text: "A calça que você guardou volta a fechar em até 2 semanas", tag: "resultado visível" },
   { text: "Gordura abdominal e de pós-parto reduz progressivamente", tag: "foco na barriga" },
-  { text: "12 min por dia, em casa — sem academia, sem equipamento", tag: "sem desculpa" },
-  { text: "Sem contar caloria, sem passar fome, sem ciclo de tentativa e erro", tag: "sem sofrimento" },
+  { text: "12 min por dia, em casa, sem precisar de academia ou equipamento", tag: "sem desculpa" },
+  { text: "Você come de verdade. Nada de contar caloria ou passar fome de novo", tag: "sem sofrimento" },
   { text: "As pessoas ao seu redor vão perguntar o que você está fazendo", tag: "resultado que aparece" },
 ];
 

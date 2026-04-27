@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+﻿import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 
 const PAYMENT_LINK = "https://pay.cakto.com.br/nftmszh_823144";
@@ -18,14 +18,14 @@ export function BigIdeaSection() {
           </h2>
           <p className="text-lg text-muted-foreground leading-relaxed">
             Anos de dieta e treino errado ensinaram seu corpo a guardar gordura para sobreviver.
-            O único jeito de sair disso é um protocolo que reprograma — não que força.
+            O único jeito de sair disso é um protocolo que reprograma, não que força.
           </p>
 
           <div className="bg-white rounded-2xl p-6 border border-primary/10 shadow-sm text-left space-y-3">
             <p className="font-bold text-foreground">O Reset Metabólico 45D entrega:</p>
-            <p className="text-muted-foreground text-base">📉 Perda de <strong className="text-foreground">até 10kg em 45 dias</strong> — incluindo gordura abdominal resistente</p>
+            <p className="text-muted-foreground text-base">📉 Perda de <strong className="text-foreground">até 10kg em 45 dias</strong>, incluindo gordura abdominal resistente</p>
             <p className="text-muted-foreground text-base">👗 Redução de medidas visível nas primeiras <strong className="text-foreground">2 semanas</strong></p>
-            <p className="text-muted-foreground text-base">⚡ Energia de volta — sem aquela sensação de cansaço constante</p>
+            <p className="text-muted-foreground text-base">⚡ A energia volta. Aquele cansaço constante some.</p>
           </div>
 
           <a href={PAYMENT_LINK} target="_blank" rel="noopener noreferrer"
